@@ -1,13 +1,13 @@
 # NoLimits Wiki
 Das offizielle Wiki für den NoLimits Bot!
 ***
-**## Generelle Informationen:**
+## **Generelle Informationen:**
 1. Prefix: "#"
 2. Anzahl an Developern: 1
 3. Anzahl an Befehlen: 2
 4: Anzahl an Klassen: 3
 ***
-**## Funktionen des Bots:**
+## **Funktionen des Bots:**
 ### Role-Check:
 Mit dem Befehl `#role-check [Rolle] [User (optional)]` können Benutzer überprüfen ob jemand, wenn kein anderer Benutzer angegeben ist sich selber, eine bestimmte im Command erwähnte Rolle hat!
 
@@ -17,5 +17,5 @@ Mit dem Befehl `#role-check [Rolle] [User (optional)]` können Benutzer überpr�
 ### Role-Sorter:
 (Noch nicht implementiert)
 ***
-**## Developer:**
+## **Developer:**
 - Gregor7008
