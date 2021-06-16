@@ -34,7 +34,7 @@ Zu den Textfeldern:
 Beispielcommand (Ergebnis unten):
 * #embed @(User(optional, ansonsten man selber)$-t (Titel)$-d (Beschreibung$-f (1. Titel)§(1. Text); (2. Titel)§(2. Text) $-i (URL des Bildes)$-o (Fußzeilentext)$-m (True/False)
 
-![Not Found](https://i.ibb.co/7WcBN7n/Bild-2021-06-16-131154.png)
+![Not Found](https://i.ibb.co/fpRZGmk/Bild-2021-06-16-131154.png)
 
 Anmerkungen:
 * Wenn man ein eigenes Bild in die Nachricht implementieren will, gibt es im Internet genug Seiten, die das Hochladen von Bildern anbieten, sodass man diese dann per Link/URL abrufen kann! Eine Seite ist [hier](https://de.imgbb.com) verlinkt.
