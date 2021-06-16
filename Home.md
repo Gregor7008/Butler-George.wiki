@@ -34,10 +34,10 @@ Zu den Textfeldern:
 Beispielcommand (Ergebnis unten):
 * #embed @(User(optional, ansonsten man selber)$-t (Titel)$-d (Beschreibung$-f (1. Titel)§(1. Text); (2. Titel)§(2. Text) $-i (URL des Bildes)$-o (Fußzeilentext)$-m (True/False)
 
-
+![Not Found](https://ibb.co/7WcBN7n)
 
 Anmerkungen:
-* Wenn man ein eigenes Bild in die Nachricht implementieren will, gibt es im Internet genug Seiten, die das Hochladen von Bildern anbieten, sodass man diese dann per Link/URL abrufen kann! Eine Seite ist hier verlinkt.
+* Wenn man ein eigenes Bild in die Nachricht implementieren will, gibt es im Internet genug Seiten, die das Hochladen von Bildern anbieten, sodass man diese dann per Link/URL abrufen kann! Eine Seite ist [hier](https://de.imgbb.com) verlinkt.
 
 ### Role-Sorter:
 (Noch nicht implementiert)
