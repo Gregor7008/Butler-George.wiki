@@ -19,25 +19,25 @@ Folgende Regeln gibt es bei den Argumenten:
 2. Im Argument werden einzelne Teile erneut mit `;` unterteilt. Diese erneut mit `§`.
 
 Folgende Argumente gibt es:
-`-t` für den Titel
-`-d` für die Beschreibung
-`-o` für die Fußzeile
-`-i` für das Bild
-`-n` für das Thumbnail
-`-f` für die Textfelder
-`-m` entscheidet ob die Textfelder möglichst in einer Linie nebeneinander (True), oder übereinander (False)gesendet werden sollen.
+*`-t` für den Titel
+*`-d` für die Beschreibung
+*`-o` für die Fußzeile
+*`-i` für das Bild
+*`-n` für das Thumbnail
+*`-f` für die Textfelder
+*`-m` entscheidet ob die Textfelder möglichst in einer Linie nebeneinander (True), oder übereinander (False)gesendet werden sollen.
 
 Zu den Textfeldern:
-Nach dem anfänglichen `$-f` kommt zunächst der Titel des 1. Textfeldes, dann, mit `§` getrennt, der Text des Feldes und, bei Bedarf, nach einem `;` dann der Titel des 2. Textfeldes usw.
-WICHTIG: Ein Textfeld MUSS immer Titel und Text haben! Ansonsten könnte es zu Fehlern kommen!
+*Nach dem anfänglichen `$-f` kommt zunächst der Titel des 1. Textfeldes, dann, mit `§` getrennt, der Text des Feldes und, bei Bedarf, nach einem `;` dann der Titel des 2. Textfeldes usw.
+*WICHTIG: Ein Textfeld MUSS immer Titel und Text haben! Ansonsten könnte es zu Fehlern kommen!
 
 Beispielcommand (Ergebnis unten):
-#embed @(User(optional, ansonsten man selber)$-t (Titel)$-d (Beschreibung$-f (1. Titel)§(1. Text); (2. Titel)§(2. Text) $-i (URL des Bildes)$-o (Fußzeilentext)$-m (True/False)
+*#embed @(User(optional, ansonsten man selber)$-t (Titel)$-d (Beschreibung$-f (1. Titel)§(1. Text); (2. Titel)§(2. Text) $-i (URL des Bildes)$-o (Fußzeilentext)$-m (True/False)
 
 
 
 Anmerkungen:
-Wenn man ein eigenes Bild in die Nachricht implementieren will, gibt es im Internet genug Seiten, die das Hochladen von Bildern anbieten, sodass man diese dann per Link/URL abrufen kann! Eine Seite ist hier verlinkt.
+*Wenn man ein eigenes Bild in die Nachricht implementieren will, gibt es im Internet genug Seiten, die das Hochladen von Bildern anbieten, sodass man diese dann per Link/URL abrufen kann! Eine Seite ist hier verlinkt.
 
 ### Role-Sorter:
 (Noch nicht implementiert)
